@@ -1,0 +1,19 @@
+limit.maxIDLength:
+  - value: 255
+    constraints: {}
+
+system.forceSearchAttributesCacheRefreshOnRead:
+  - value: true
+    constraints: {}
+
+limit.historyCount.suggestContinueAsNew:
+  - value: 100
+    constraints: {}
+
+limit.historyCount.error:
+  - value: 1000
+    constraints: {}
+
+limit.historySize.warn:
+  - value: 500
+    constraints: {}

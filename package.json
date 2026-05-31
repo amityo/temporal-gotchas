@@ -1,0 +1,33 @@
+{
+  "name": "temporal-examples",
+  "version": "1.0.0",
+  "description": "Temporal workflow to demonstrate max event history overflow",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "worker": "node dist/worker.js",
+    "workflow": "node dist/workflow.js",
+    "client": "node dist/client.js",
+    "example-1": "node dist/example-1-history-exceeds-limits",
+    "example-2": "node dist/example-2-continue-as-new",
+    "example-3": "node dist/example-3-exceeds-blob-size",
+    "example-4": "node dist/example-4-heartbeat-timeout",
+    "example-5": "node dist/example-5-non-serializable-result",
+    "example-6": "node dist/example-6-pending-workflow",
+    "example-7": "node dist/example-7-signals",
+    "example-8": "node dist/example-8-pending-child-workflows",
+    "example-9": "node dist/example-9-child-workflow-exceeds-limit",
+    "dev": "ts-node --transpile-only src/client.ts"
+  },
+  "dependencies": {
+    "@temporalio/client": "^1.17.2",
+    "@temporalio/worker": "^1.17.2",
+    "@temporalio/workflow": "^1.17.2",
+    "date-fns": "^4.1.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.1",
+    "typescript": "^5.7.3"
+  }
+}
